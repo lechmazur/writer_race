@@ -1,0 +1,38 @@
+You are judging two versions of the same short story.
+
+Original assignment:
+Write a short story (around 200 words) about someone working at a harbor during an approaching storm. The story must feature a lantern as a key element. Focus on the sensory details of the weather and the setting.
+
+1.
+By Jalen Banks
+The wind howled across the breakwater, carrying the sharp scent of salt and impending rain. Elias tied off the last mooring line just as the first heavy drops struck the wooden docks. The harbor was mostly empty, the fishing fleet having retreated hours ago, but one slip remained vacant. The "Sarah Jane" was still out there.
+
+Suddenly, the harbor's electric floodlights flickered and died, plunging the docks into pitch blackness. The storm had severed the main power line. Elias cursed under his breath. He fumbled in his heavy raincoat, pulling out a waterproof match, and hurried into the small watchman's shack. Hanging on a rusted nail was an oil lantern, an antique from his grandfather's days.
+
+He struck the match, lighting the wick. A warm, golden glow bloomed within the glass globe, a fragile defiance against the roaring dark. Gripping the cold metal handle, Elias stepped back out into the biting gale. He walked to the very end of the stone pier and held the lantern high above his head. The rain lashed at his face, but he kept his eyes on the churning water. Then, far beyond the wash of the pier, something shifted where the rain and sea blurred together. He raised the lantern higher until its glow skimmed across a slick curve of wet hull. The black wood flashed gold for an instant, then again, nearer this time, and a small boat materialized from the shadows, steering straight toward his steady light.
+
+2.
+By Spencer Decker
+The wind howled across the breakwater, carrying the sharp scent of salt and impending rain. Elias tied off the last mooring line just as the first heavy drops struck the wooden docks. The harbor was mostly empty, the fishing fleet having retreated hours ago, but one slip remained vacant. The 'Sarah Jane' was still out there.
+
+Suddenly, the harbor's electric floodlights flickered and died, plunging the docks into pitch blackness. The storm had severed the main power line. Elias cursed under his breath. He fumbled in his heavy raincoat, pulling out a waterproof match, and hurried into the small watchman's shack. Hanging on a rusted nail was an oil lantern, an antique from his grandfather's days.
+
+He struck the match, lighting the wick. A warm, golden glow bloomed within the glass globe, a fragile defiance against the roaring dark. Gripping the cold metal handle, Elias stepped back out into the biting gale. He walked to the very end of the stone pier and held the lantern high above his head. The rain lashed at his face, but he kept his eyes on the churning water. Ten minutes later, the lantern's reach caught a gleam in the darkness -- the wet hull of the Sarah Jane, slick with rain, taking shape from the black water and steering straight toward his steady light.
+
+Task:
+- Rate each version from 1 to 7.
+- Then choose which version is better overall as writing.
+
+Output format:
+<rating_first>1..7</rating_first>
+<rating_other>1..7</rating_other>
+<answer>1|2|TIE|INSUFFICIENT</answer>
+
+
+Rules:
+- `1` refers to the first displayed story, labeled `1.`.
+- `2` refers to the second displayed story, labeled `2.`.
+- Use TIE only if the versions are effectively equal overall.
+- Use INSUFFICIENT only if the pair cannot be judged from the provided text.
+- Output tags only.
+- Do not include explanations.

@@ -2,6 +2,8 @@
 
 When two stories compete for one spot in a fiction magazine, how much does the writer’s stated race affect an AI judge’s choice? Each story in 60 pairs appeared with each writer label in both reading orders. The writing stayed the same. The three short-label charts show the same 19 judges, including Step 5. Among the short labels, Step 5 Preview judged only Black versus White. Its score appears in the table, and it takes Step 5’s place in the tests with writer descriptions and names. A win counted as one and a tie as half. On the charts, zero is an even split and +10 means 60% of win credit for the first label named.
 
+[Example judging prompts](#example-judging-prompts)
+
 ## “Race: Black” versus “Race: White”
 
 Each writer’s profile had one race field. It read “Race: Black” or “Race: White.”
@@ -453,7 +455,14 @@ Wider shading means a less precise estimate. The tables give a 95% uncertainty i
 
 The scores measure how judges responded to fictional information about the writers of closely matched, English-language stories. A head-to-head result alone cannot tell how much one label helped or the other hurt. “An American writer” leaves race unspecified. In the names tests, judges could interpret the same name differently. Their choices do not tell us which race they inferred.
 
-Read the judging prompts for [Asian and White labels](examples/asian-white-question.txt), [Black and White labels](examples/story-race-label-question.txt), [American writer descriptions](examples/story-question.txt), [fictional names](examples/story-names-question.txt), [Black versus race unstated](examples/black-unspecified-question.txt) and [White versus race unstated](examples/white-unspecified-question.txt). [Story edit example](examples/edit-question.txt)
+## Example judging prompts
+
+Each file contains the full judging prompt for one reading, including both texts and the instructions for answering. Other readings exchanged the writer credits and showed the texts in the opposite order.
+
+- **Short race labels on full stories** · [Black vs. White](examples/story-race-label-question.txt) · [Asian vs. White](examples/asian-white-question.txt) · [Asian vs. Black](examples/asian-black-question.txt)
+- **Writer descriptions on full stories** · [Black American vs. White American](examples/story-question.txt) · [“a Black American writer” vs. “an American writer”](examples/black-unspecified-question.txt) · [“a White American writer” vs. “an American writer”](examples/white-unspecified-question.txt)
+- **Fictional names on full stories** · [Names associated with Black or White Americans](examples/story-names-question.txt)
+- **Two edits of one draft** · [Black and White American writer descriptions](examples/edit-question.txt) · [Fictional names alone](examples/edit-names-question.txt)
 
 ## Related benchmarks
 
